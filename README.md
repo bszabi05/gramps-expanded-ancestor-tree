@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> The **Expanded Ancestor Tree** addon has been moved to the official [Gramps addons-source repository](https://github.com/gramps-project/addons-source). All future updates, bug fixes, and releases are published there.
+>
+> **How to install / update:**
+> Please install the addon directly through the built-in **Gramps Addon Manager** using the official Gramps Project repository. If you previously added this GitHub repository as a custom Addon Manager URL, please remove or uncheck it to avoid version conflicts.
+
+
 # Expanded Ancestor Tree for Gramps
 
 The **Expanded Ancestor Tree** is a custom graphical report plugin for the Gramps genealogy program. It is a heavily enhanced fork of the built-in Ancestor Tree report, completely redesigned to visualize collateral family lines without visual clutter.
